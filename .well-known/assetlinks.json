@@ -1,1 +1,4 @@
-
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": { "namespace": "android_app", "package_name": "com.crystalxr.amse208", "sha256_cert_fingerprints": ["DB:D7:03:86:E3:78:D2:AE:55:AB:01:02:E0:40:CF:A6:12:87:C6:9E:FA:91:0A:56:17:81:4E:0D:73:8E:FB:6E"] }
+}]
